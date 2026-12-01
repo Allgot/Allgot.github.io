@@ -23,6 +23,8 @@ latest_posts:
   enabled: false
 ---
 
+[한국어 (Korean version)]({{ '/ko/' | relative_url }})
+
 I am currently pursuing a Ph.D. degree in Computer Science at KAIST.
 My research focuses on secure and open communication on the Internet, where I analyze protocols to find vulnerabilities that compromise user privacy. My main research interests include:
 

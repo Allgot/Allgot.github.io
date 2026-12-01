@@ -206,19 +206,3 @@ html[data-theme-setting="light"] {
 #light-toggle:hover .fa-half-sun-moon::after {
   color: var(--global-theme-color);
 }
-
-.korean-link {
-  display: inline-block;
-  font-size: 0.75rem;
-  font-weight: 400;
-  padding: 2px 7px;
-  border: 1px solid var(--global-text-color-light);
-  border-radius: 4px;
-  line-height: 1.4;
-  white-space: nowrap;
-
-  &:hover {
-    color: var(--global-theme-color);
-    border-color: var(--global-theme-color);
-  }
-}
