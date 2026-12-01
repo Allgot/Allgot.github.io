@@ -33,5 +33,5 @@ My research focuses on secure and open communication on the Internet, where I an
 - Internet Measurement;
 - Censorship and Surveillance.
 
-Please see my [CV](/assets/pdf/CV.pdf) and [publication records](/_pages/publications.md) for more details.
+Please see my [CV](/assets/pdf/CV.pdf) and [publication records]({{ '/publications/' | relative_url }}) for more details.
 You can also take a look at my [CV of Failures](/assets/pdf/CVF.pdf) to see some of the setbacks I have encountered.

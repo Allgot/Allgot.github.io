@@ -18,6 +18,21 @@
     google_scholar_id = {2osOgNQ5qMEC},
 }
 
+@inproceedings{kim26mango,
+    abbr = {Security},
+    author = {Kim, Junga and Choi, Yiseul and Kim, Gaeun and Han, Sohyun and Lee, Jinseo and Oh, Se Eun and Kang, Min Suk and Kim, Seongmin},
+    title = {MANGO: Mapping the Investigative Utility and Anonymity Cost of Role-Conditioned Metadata Logging in Tor},
+    booktitle = {Proceedings of the 10th KIISC International Conference on Mobile Internet Security},
+    series = {MobiSec '26},
+    year = {2026},
+    location = {Taichung, Taiwan},
+    numpages = {20},
+    publisher = {KIISC},
+    address = {Seoul, Republic of Korea},
+    abstract = {Tor's relay design prevents any single relay from observing both the origin and destination of a communication, protecting users but leaving little network-side evidence when endpoint artifacts indicate misuse. We ask whether limited relay-side metadata can corroborate such artifacts without imposing broad anonymity cost. We introduce role-conditioned logging, where the metadata retained by a relay depends on its circuit role, and evaluate the collateral risk to unrelated benign clients. We model this risk with a circuit-usage inference game derived from AnoA: given policy-filtered relay observations, an adversarial observer tries to decide whether a benign client used a specific logged circuit. Using Shadow simulations at 1% of the live Tor network scale, driven by six months of consensus traces, we find that in the reported controlled experiment, default logging, shared temporal anchors, and role-specific event presence yield relatively small empirical event-pattern TV estimates, corresponding to an increase of at most 0.42 percentage points in the TV-derived guessing score over default logging. Linkage-oriented fields change this behavior: rendezvous-cookie exposure produces a TV-derived guessing score to about 69.2%. These results separate policies that support limited corroboration with little measured leakage from policies whose forensic value comes with substantial circuit-usage side-channel risk.},
+    selected = {false},
+}
+
 @inproceedings{lee26deanonymizing,
     abbr = {Security (Domestic)},
     author = {Lee, Jinseo and Park, Jungmin and Han, Sohyun and Hong, Saeyeon and Kim, JungA and Choi, Yiseul and Kim, Seongmin and Oh, Se Eun and Kang, Min Suk},
@@ -38,7 +53,7 @@
     abbr = {Security},
     author = {Kim, Dong Hyeok and Lee, Jinseo and Kang, Min Suk},
     title = {A Scripting Language for Security Patching in Open RAN},
-    booktitle = {Proceedings of the 9th International Conference on Mobile Internet Security},
+    booktitle = {Proceedings of the 9th KIISC International Conference on Mobile Internet Security},
     series = {MobiSec '25},
     year = {2025},
     location = {Sapporo, Japan},
