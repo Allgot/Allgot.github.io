@@ -1,8 +1,8 @@
 "Networking":
-  color: "#3f97da"
+  color: "light-dark(#77c0f7, #3f97da)"
 
 "Security":
-  color: "#b0102d"
+  color: "light-dark(#f26881, #b0102d)"
 
 "Security (Domestic)":
-  color: "#b0102d"
+  color: "light-dark(#ad3d6c, #910a42)"
